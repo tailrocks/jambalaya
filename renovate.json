@@ -11,6 +11,29 @@
       "matchPackageNames": [
         "com.graphql-java:{/,}**"
       ]
+    },
+    {
+      "description": "Keep Micronaut on 4.x while the project targets Java 21",
+      "matchPackageNames": [
+        "io.micronaut:micronaut-inject-java",
+        "io.micronaut.graphql:micronaut-graphql"
+      ],
+      "allowedVersions": "[,5.0.0)"
+    },
+    {
+      "description": "Update Velnor-generated workflows through their generator inputs",
+      "matchManagers": [
+        "github-actions"
+      ],
+      "matchFileNames": [
+        ".github/workflows/ci-main.yml",
+        ".github/workflows/ci-policy.yml",
+        ".github/workflows/ci-pr.yml",
+        ".github/workflows/ci-unit-gradle.yml",
+        ".github/workflows/maintenance.yml",
+        ".github/workflows/nightly.yml"
+      ],
+      "enabled": false
     }
   ]
 }
